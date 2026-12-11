@@ -249,6 +249,27 @@ a:not([href]):not([class]), a:not([href]):not([class]):hover {
   text-decoration: none;
 }
 
+#bouton {
+  display: inline-block;
+  font-family: var(--bs-pink);
+  /*font-size: 12px; */
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border: 1px solid var(--bs-yellow);
+  border-radius: 2px;
+  color: var(--bs-pink);
+  margin: 0 2px;
+  transition: all var(--bs-cyan);
+}
+
+#bouton:hover {
+  background: var(--bs-gray-100);
+  border-color: var(--bs-warning);
+  color: var(--bs-primary);
+}
+
+
 pre,
 code,
 kbd,
